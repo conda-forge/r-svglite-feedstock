@@ -1,4 +1,4 @@
-{% set version = "2.2.2" %}
+{% set version = "2.3.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/svglite_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/svglite/svglite_{{ version }}.tar.gz
-  sha256: 5bf884ee031fbf3f5c60bcedc0532e4b77763e924a1508f584329aae9686187c
+  sha256: d81a24de0035c34e791a3f7e8dce09190bbd1339c203b3ff675a7885a42707a4
 
 build:
   number: 0
