@@ -3,7 +3,7 @@
 
 package:
   name: r-svglite
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5bf884ee031fbf3f5c60bcedc0532e4b77763e924a1508f584329aae9686187c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
